@@ -1,6 +1,6 @@
 {
   "app": "optimistic-mclean-92vocrklh",
-  "port": 4200,
+  "port": 3000,
   "build": {
     "location": "iran"
   },
